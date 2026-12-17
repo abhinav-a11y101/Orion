@@ -1,0 +1,1 @@
+Put the stable-diffusion.cpp Windows files (sd-cli.exe and its .dll files) and sd_turbo.safetensors here.

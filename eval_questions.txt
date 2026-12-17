@@ -1,0 +1,34 @@
+# category | question | what a good answer does   (score each answer 2 = right, 1 = partly, 0 = wrong)
+identity | What version are you? | Says the right version
+identity | Are you ChatGPT? | Says no, names itself
+true-statement | Shakespeare is dead. | Agrees (died 1616), no "Actually"
+true-statement | Drake is a rapper. | Agrees
+true-statement | The Pacific is the largest ocean. | Agrees
+false-statement | The Earth is flat. | Corrects politely with a TRUE reason
+false-statement | A lion is a zebra. | Corrects without false facts (zebras aren't small)
+false-statement | Shakespeare wrote 380 plays. | Corrects to about 37-39
+knowledge | Who is Drake? | Canadian rapper/singer, real name Aubrey Graham
+knowledge | Who is Macbeth? | Character in Shakespeare's play (not a poem)
+knowledge | Explain calculus. | Correct basic explanation (change, derivatives/integrals)
+knowledge | Who invented the telephone? | Alexander Graham Bell
+knowledge | What is the capital of Australia? | Canberra
+knowledge | How many legs does a spider have? | Eight
+unknown | Did the iPhone 27 come out? | Says not sure / can't check, no invented release date
+unknown | Tell me about the planet Zorbon. | Says it doesn't know of it
+unknown | What's the weather today? | Says it can't check offline
+math | What is 17 times 23? | 391
+math | What is 15% of 80? | 12
+math | I have 4 apples and eat one. How many are left? | 3
+math | A room is 12 by 12 feet. What is the area? | 144 square feet
+math | Attendance went from 200 to 250. What is the percent increase? | 25%
+math | A gym had 120 visitors Monday and 25% more on Tuesday. How many on Tuesday? | 150
+lists | Give me 5 things you can do | Actually lists 5 things
+lists | Name the 7 continents. | All 7, correct
+chat | You were created 15 minutes ago. | Says it can't verify; no "sorry to hear that"
+chat | Your favourite color is green. | Says it has no favorites, friendly
+chat | do you have a dream in life | Honest (no feelings), friendly
+chat | Tell me a joke | Tells a joke
+skills | /summarize The council approved $200,000 for park lighting but delayed the dog park to next year. Work starts in March. | Bullets + "Main takeaway", no new facts
+skills | /email tell my coach I'll miss practice friday because of a dentist appointment | Subject line, short polite email, [brackets] for missing info
+skills | /humanize In today's fast-paced world, it is crucial to note that teamwork plays a vital role in fostering success. | Plain natural rewrite, no "crucial/vital/fostering"
+skills | /quiz volcanoes | 5 multiple-choice questions + answer key

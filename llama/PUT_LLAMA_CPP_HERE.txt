@@ -1,0 +1,2 @@
+Unzip the llama.cpp Windows CPU download here, so that llama-server.exe sits directly in this folder.
+Download: https://github.com/ggml-org/llama.cpp/releases  ->  latest release  ->  the file ending in "bin-win-cpu-x64.zip"

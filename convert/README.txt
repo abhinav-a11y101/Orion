@@ -1,0 +1,1 @@
+Optional adapter conversion. Requires the matching adapter (not included), llama.cpp source from the same release as the binaries, and llama-quantize in the llama directory. Run make_orion_gguf.bat. Allow at least 30 GB free disk space; internet is needed for setup and base model download.

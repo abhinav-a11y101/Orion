@@ -1,0 +1,2 @@
+Voice reply files go here: one Piper voice = a .onnx file plus its .onnx.json file.
+The speech-to-text model downloads into whisper\ automatically the first time you use the microphone.
