@@ -21,8 +21,8 @@ import wave
 HERE = os.path.dirname(os.path.abspath(__file__))
 MEMORY_FILE = os.path.join(HERE, "data", "long_term_memory.json")
 VISION_DIR = os.path.join(HERE, "models", "vision")
-VOICE_DIR = os.path.join(HERE, "voice")
-SD_DIR = os.path.join(HERE, "imagine")
+VOICE_DIR = os.environ.get("ORION_VOICE_DIR", os.path.join(HERE, "voice"))
+SD_DIR = os.environ.get("ORION_IMAGE_DIR", os.path.join(HERE, "imagine"))
 OUTPUT_DIR = os.path.join(HERE, "outputs")
 
 
@@ -222,7 +222,7 @@ def transcribe(audio_path):
     from faster_whisper import WhisperModel
     if _stt is None:
         _stt = WhisperModel("base.en", device="cpu", compute_type="int8",
-                            download_root=os.path.join(VOICE_DIR, "whisper"))
+                            download_root=os.path.join(HERE, "voice", "whisper"))
     segments, _ = _stt.transcribe(audio_path, beam_size=1, vad_filter=True)
     return " ".join(s.text.strip() for s in segments).strip()
 
