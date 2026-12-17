@@ -37,3 +37,9 @@ venv/
 /convert/llama.cpp*/
 /convert/orion-1.2-lora/
 eval_results_*.csv
+
+*.sqlite3
+*.sqlite3-*
+*.log
+training/artifacts/
+training/generated/

@@ -1,4 +1,4 @@
 @echo off
-taskkill /im llama-server.exe /f >nul 2>nul
-echo Orion's engine stopped.
-timeout /t 2 >nul
+echo Close the Orion 1.3 application window. It automatically stops its own engine.
+echo No unrelated llama-server processes will be stopped.
+pause
